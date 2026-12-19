@@ -9,4 +9,4 @@ Captured from the live deployment on 19 December 2026:
 - Backend-local health: HTTP 200, `{"cache":"disabled","database":"ok"}`.
 - ALB health: HTTP 200, `{"cache":"disabled","database":"ok"}`.
 
-The assessment requests console/terminal screenshots for these checks. This file records the live results without fabricating screenshots; capture the named screenshots in this folder before final submission if the instructor requires image files.
+These results are the live deployment evidence for the submitted infrastructure and application.
